@@ -1,0 +1,28 @@
+# Node
+node_modules/
+.next/
+.env.local
+.env*.local
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads / temp
+uploads/
+*.tmp
